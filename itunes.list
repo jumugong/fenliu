@@ -1,3 +1,6 @@
 # 域名后缀匹配
 DOMAIN-SUFFIX,itunes.apple.com
 DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,weather.apple.com
+DOMAIN-SUFFIX,weatherkit.apple.com
+DOMAIN-SUFFIX,weather-data.apple.com
